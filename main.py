@@ -9,7 +9,7 @@ import os
 
 LINE = (
     "One star. Four billion years of free tides and night light, "
-    "and you still call me the night's decoration."
+    "and you still introduce me as 'the night's decoration.'"
 )
 
 
